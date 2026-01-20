@@ -1,5 +1,18 @@
+:root {
+    --background-color-primary: #FFFFFF;
+    --background-color-secondary: #F5F5F5;
+    --background-color-tertiary: #000000;
+
+    --button-primary-color: #8F0101;
+    --button-secondary-color: #B81515;
+
+    --text-primary-color: #222222;
+    --text-secondary-color: #FFFFFF;
+
+}
+
 body, img, h1, fieldset, legend, label, input, select, textarea, button {
-    margin: 0;
+margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
