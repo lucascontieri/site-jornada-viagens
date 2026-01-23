@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Montserrat";
-  src: url(/fonts/Montserrat-Regular.ttf);
+  src: url(../fonts/Montserrat-Regular.ttf);
   font-style: normal;
   font-display: swap;
   /*Realiza a renderição com uma fonte padrão, caso não funcione a declarada*/
@@ -36,4 +36,8 @@ button {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat";
 }
